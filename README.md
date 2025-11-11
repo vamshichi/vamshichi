@@ -1,100 +1,89 @@
-<!-- Futuristic GitHub Profile README for Vamshi CH -->
-
-<h1 align="center">🚀 Hi there, I'm <span style="color:#00d4ff;">Vamshi C H</span> 👋</h1>
-<h3 align="center">Senior Full Stack Developer | Next.js | TypeScript | AWS | Web3 | Cloud | 3D Visualization</h3>
+<h1 align="center">👨‍💻 Vamshi C H </h1>
+<h3 align="center">Senior Full Stack Developer & Cloud Architect</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Engineer;Cloud-Native+Developer;Web3+and+AI+Innovator;Building+Scalable+SaaS+Ecosystems;Let's+Create+Something+Futuristic!&center=true&width=700&height=45&color=00d4ff">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Specializing+in+Scalable+SaaS+Solutions;Next.js,+TypeScript,+AWS+Expert;Building+High-Performance+Cloud-Native+Systems;Web3+and+AI+Integration+Strategy&center=true&width=680&height=40&color=057bff&font=Roboto">
 </p>
 
 ---
 
-### 🧠 About Me
+## 🎯 Professional Profile & Focus
 
-💡 Passionate about **building intelligent, scalable, and cloud-native applications**.  
-🌐 Specializing in **Next.js**, **TypeScript**, **Node.js**, and **AWS**.  
-⚙️ Experienced in **connection pooling**, **CDN optimization**, **Web3**, and **3D visualization**.  
-🧩 Focused on merging **AI, cloud automation, and blockchain** into future-ready web systems.  
-🎯 Always exploring **serverless, edge computing, and decentralized architectures**.  
+Dedicated Senior Full Stack Developer with expertise in designing, deploying, and maintaining **highly scalable, cloud-native applications**. My focus is on leveraging **Next.js, TypeScript, and AWS** to deliver enterprise-grade performance and architectural integrity.
 
----
-
-### ⚙️ Tech Stack & Tools
-
-#### 🧩 **Frontend**
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?logo=tailwind-css&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?logo=three.js&logoColor=white)
-
-#### ⚙️ **Backend**
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-404D59?logo=express&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?logo=mongodb&logoColor=white)
-
-#### ☁️ **Cloud & DevOps**
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?logo=render&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions&logoColor=white)
-
-#### ⚡ **Other Tools**
-![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
-![PM2](https://img.shields.io/badge/PM2-2B037A?logo=pm2&logoColor=white)
-![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?logo=google-analytics&logoColor=white)
-![Web3.js](https://img.shields.io/badge/Web3.js-F16822?logo=web3.js&logoColor=white)
-![Blockchain](https://img.shields.io/badge/Blockchain-121D33?logo=ethereum&logoColor=white)
+* **Core Expertise:** Full Stack Development, System Architecture, and Cloud Infrastructure (AWS).
+* **Key Focus Areas:**
+    * **Performance Optimization:** Connection pooling, global CDN strategy (Cloudflare), and edge computing.
+    * **Modern Paradigms:** Serverless, decentralized systems (Web3), and AI-driven process automation.
+    * **Visualization:** Implementing sophisticated 3D web experiences using Three.js for complex data representation.
 
 ---
 
-### 💼 Featured Projects
+## 🛠️ Technology Stack (Enterprise Grade)
 
-| 🧩 Project | 🛠️ Tech Stack | 🔗 Link |
-|------------|----------------|--------|
-| 🧾 **CRM Dashboard** | Next.js, Prisma, MongoDB, AWS | [View Repo](https://github.com/vamshichi/crm-dashboard) |
-| 🏋️ **FitnessFest** | Next.js, TypeScript, MongoDB, Cloudflare | [View Repo](https://github.com/vamshichi/fitnessfest) |
-| 💼 **BizTrade** | Next.js, PostgreSQL, CDN, Prisma | [View Repo](https://github.com/vamshichi/biztrade) |
-| 💳 **Paytm Wallet Clone** | React, Node.js, MongoDB | [View Repo](https://github.com/vamshichi/paytm-wallet) |
+A curated list of core technologies used for architecting robust and efficient applications.
+
+### 🌐 Frontend & Client-Side Logic
+| Category | Technology | Badge |
+| :--- | :--- | :--- |
+| **Framework** | Next.js | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) |
+| **UI Library** | React | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) |
+| **Language** | TypeScript | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) |
+| **Styling** | TailwindCSS | ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat&logo=tailwind-css&logoColor=white) |
+
+### ⚙️ Backend & Data Management
+| Category | Technology | Badge |
+| :--- | :--- | :--- |
+| **Runtime** | Node.js / Express | ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white) |
+| **ORM** | Prisma | ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white) |
+| **Database (Relational)** | PostgreSQL | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) |
+| **Database (NoSQL)** | MongoDB | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) |
+
+### ☁️ Cloud, DevOps, & Infrastructure
+| Category | Technology | Badge |
+| :--- | :--- | :--- |
+| **Cloud Provider** | AWS | ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazon-aws&logoColor=white) |
+| **Deployment** | Vercel / Docker | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white) |
+| **CI/CD** | GitHub Actions | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white) |
+| **Optimization** | Cloudflare | ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white) |
 
 ---
 
-### 🧭 Technical Interests
-🚀 Scalable **SaaS & Web3 architectures**  
-🧠 **AI-driven analytics and process automation**  
-☁️ **Cloud-native deployments** with AWS, Edge Functions, and CDN optimization  
-💽 High-concurrency **database systems with connection pooling**  
-🌌 **3D Web Visualization** using Three.js & React Three Fiber  
-🔗 **Blockchain integrations**, smart contracts & decentralized authentication  
+## 💼 Featured Projects (Architectural Samples)
+
+Highlighting projects that demonstrate architectural complexity and scaling solutions.
+
+| Project Name | Primary Stack | Architectural Highlight | Repository |
+| :--- | :--- | :--- | :--- |
+| **CRM Dashboard** | Next.js, Prisma, MongoDB, AWS | Scalable SaaS core with serverless backend integration. | [View Repo](https://github.com/vamshichi/crm-dashboard) |
+| **FitnessFest** | Next.js, TypeScript, Cloudflare | High-performance static generation with Edge Functions. | [View Repo](https://github.com/vamshichi/fitnessfest) |
+| **BizTrade** | Next.js, PostgreSQL, CDN, Prisma | Optimized database connection pooling for high-traffic commerce. | [View Repo](https://github.com/vamshichi/biztrade) |
+| **Paytm Wallet Clone** | React, Node.js, MongoDB | Secure and efficient full stack transactional system implementation. | [View Repo](https://github.com/vamshichi/paytm-wallet) |
 
 ---
 
-### 📈 GitHub Stats & Insights
+## 📈 Development Metrics
+
+A clear view of contribution consistency and coding engagement.
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vamshichi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vamshichi&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vamshichi&theme=tokyonight&no-bg=true&no-frame=true&column=6"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=vamshichi&show_icons=true&theme=default&hide_border=true&count_private=true&line_height=25&title_color=057bff&icon_color=057bff" height="170"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vamshichi&theme=light&hide_border=true&line_height=25&ring=057bff&currstreak=057bff" height="170"/>
 </p>
 
 ---
 
-### 🌍 Connect With Me
+## 🤝 Connect & Collaborate
+
+I am open to discussions on architectural challenges, performance optimization, and innovative projects.
 
 <p align="center">
-  <a href="https://linkedin.com/in/vamshichi" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white"></a>
-  <a href="https://vamshich-portfolio.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000?logo=vercel&logoColor=white"></a>
-  <a href="mailto:chvamshi03@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white"></a>
-  <a href="https://github.com/vamshichi" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"></a>
+  <a href="https://linkedin.com/in/vamshichi" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://vamshich-portfolio.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="mailto:chvamshi03@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://github.com/vamshichi" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
 ---
 
-<h3 align="center">✨ “Building systems where performance meets innovation — powered by cloud, AI, and decentralization.” ✨</h3>
+<h3 align="center">✨ Architecting solutions that drive business value and performance. ✨</h3>
